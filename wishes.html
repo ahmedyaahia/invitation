@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#f6efe3">
+  <title>تهاني العروسين</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Aref+Ruqaa:wght@400;700&family=IBM+Plex+Sans+Arabic:wght@400;500;600&display=swap">
+  <link rel="stylesheet" href="invite.css">
+  <style>
+    body{min-height:100svh;background:var(--bg)}
+    .wishes-page{max-width:760px;margin:auto;padding:64px 20px 110px}
+    .wishes-page .section-kicker{margin:0 0 10px}
+    .wishes-list{display:grid;gap:16px;margin:32px 0;text-align:right}
+    .wish-card{background:#fffdf9;border:1px solid rgba(179,140,97,.28);border-radius:18px;padding:20px 22px;box-shadow:0 8px 26px rgba(74,59,40,.08)}
+    .wish-card h3{margin:0 0 8px;color:var(--wine);font-size:1.1rem}
+    .wish-card p{margin:0;color:var(--fg);line-height:1.9;white-space:pre-wrap}
+    .wish-card time{display:block;margin-top:12px;color:var(--muted);font-size:.82rem}
+    .empty-wishes{padding:36px 20px;border:1px dashed var(--line);border-radius:18px;color:var(--muted)}
+    .wishes-actions{display:flex;justify-content:center;gap:10px;flex-wrap:wrap}
+  </style>
+</head>
+<body>
+  <main class="wishes-page">
+    <p class="section-kicker">WISHES FOR THE COUPLE</p>
+    <h1 class="display-ar">تهاني الحضور</h1>
+    <div class="wishes-actions">
+      <button class="btn" id="clearWishes" type="button">مسح التهاني</button>
+    </div>
+    <div class="wishes-list" id="wishesList"></div>
+  </main>
+  <script src="config.js"></script>
+  <script src="wishes.js"></script>
+</body>
+</html>
