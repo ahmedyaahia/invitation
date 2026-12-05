@@ -4,22 +4,21 @@
 
   const $ = (id) => document.getElementById(id);
 
-  const arabicDigits = (n) =>
-    String(n).replace(/\d/g, (d) => '٠١٢٣٤٥٦٧٨٩'[Number(d)]);
+  const arabicDigits = (n) => String(n);
 
   $('groomAr').textContent = c.groom;
   $('brideAr').textContent = c.bride;
   $('namesEn').textContent = `${c.groomEn} & ${c.brideEn}`;
-  $('footerNames').textContent = `${c.bride} & ${c.groom}`;
-  document.title = `دعوة زفاف ${c.groom} و${c.bride}`;
+  $('footerNames').textContent = `${c.groom} & ${c.bride}`;
+  document.title = `${c.groom} & ${c.bride} Wedding`;
 
-  $('galleryTitle').textContent = c.galleryTitle || 'لحظاتنا';
+  $('galleryTitle').textContent = c.galleryTitle || 'Our Moments';
   $('galleryIntro').textContent = c.galleryIntro || c.story;
-  $('welcomeTitle').textContent = c.welcomeTitle || '!أهلاً وسهلاً';
+  $('welcomeTitle').textContent = c.welcomeTitle || 'Welcome!';
   $('welcomeText').textContent = c.welcomeText || c.story;
 
   const wedding = new Date(c.date);
-  const formatted = new Intl.DateTimeFormat('ar-EG', {
+  const formatted = new Intl.DateTimeFormat('en-US', {
     weekday: 'long',
     year: 'numeric',
     month: 'long',
@@ -97,6 +96,7 @@
   function openEnvelope() {
     if (opening || opened) return;
     opening = true;
+    if (audio.paused) tryPlayMusic();
     gate.classList.add('is-opening');
     sealBtn.disabled = true;
     // The opening is guaranteed even when the external video is unavailable.
@@ -121,6 +121,7 @@
     }
     await tryPlayMusic();
   });
+  tryPlayMusic();
 
   $('rsvp').addEventListener('submit', async (e) => {
     e.preventDefault();
@@ -128,7 +129,7 @@
     const message = $('guestMessage').value.trim();
 
     if (!name || !message) {
-      alert('برجاء كتابة الاسم والتهنئة');
+      alert('Please enter your name and wish');
       return;
     }
 
@@ -150,10 +151,10 @@
       if (!response.ok) throw new Error(await response.text());
 
       e.target.reset();
-      alert('تم إرسال التهنئة بنجاح');
+      alert('Your wish was sent successfully');
     } catch (error) {
       console.error('تعذر إرسال التهنئة', error);
-      alert('تعذر إرسال التهنئة، برجاء المحاولة مرة أخرى');
+      alert('Unable to send your wish. Please try again');
     } finally {
       submitButton.disabled = false;
     }

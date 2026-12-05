@@ -7,7 +7,6 @@
   }
 
   const list = document.getElementById('wishesList');
-  const clearButton = document.getElementById('clearWishes');
 
   async function getWishes() {
     const response = await fetch(
@@ -58,10 +57,6 @@
       list.innerHTML = '<p class="empty-wishes">تعذر تحميل التهاني. تأكد من إعداد الجدول والصلاحيات.</p>';
     }
   }
-
-  clearButton.addEventListener('click', () => {
-    alert('مسح التهاني من قاعدة البيانات غير مفعل حالياً.');
-  });
 
   render();
 })();

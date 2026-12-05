@@ -1,62 +1,56 @@
-// إعدادات الدعوة — عدّل القيم هنا فقط
+// Wedding invitation settings — edit values here
 window.INVITE_CONFIG = {
-  groom: 'احمد',
-  bride: 'فوفا',
+  groom: 'Ahmed',
+  bride: 'Oufomia',
   groomEn: 'Ahmed',
-  brideEn: 'Foufa',
+  brideEn: 'Oufomia',
 
-  date: '2027-01-08T19:00:00+02:00',
+  date: '2027-01-08T19:30:00+02:00',
   timeZone: 'Africa/Cairo',
-  dateDisplayEn: '8 يناير 2027',
+  dateDisplayEn: 'January 8, 2027',
 
-  venue: 'مسجد المشير طنطاوي',
-  venueEn: 'El-Mosheer Tantawy Mosque',
+  venue: 'El-Mosheer Tantawy Mosque, Al Nour Hall',
+  venueEn: '',
   address: '',
-  addressEn: '',
+  addressEn: 'Cairo, Egypt',
   mapUrl: 'https://maps.app.goo.gl/f365jTEZj9TEyzxs5',
 
   whatsappNumber: '201004336275',
   wishesCode: 'toscana2027',
 
-  // وسائط تجريبية (نفس أصول ديمو Wedvite Toscana — للمعاينة فقط)
   media: {
     envelopeClosed:
-      'https://vtwrzikavnlkqyhjcbsu.supabase.co/storage/v1/object/public/wedding-media/_assets/envelope-library/og/goldleaf-terracotta-square.jpg',
-    venueSketch: 'https://wedvite.net/gallery/gallery-4.jpg',
-    envelopePoster: 'https://wedvite.net/envelopes/goldleaf-terracotta-open-poster.jpg',
+      'images/goldleaf-terracotta-square.jpg',
+    venueSketch: 'images/gallery-4.jpg',
+    envelopePoster: 'images/goldleaf-terracotta-open-poster.jpg',
     envelopeOpenVideo: 'https://wedvite.net/envelopes/goldleaf-terracotta-open.mp4',
-    heroVideo: 'https://wedvite.net/toscana/hero-video.mp4',
-    heroPoster: 'https://wedvite.net/envelopes/goldleaf-terracotta-open-poster.jpg',
-    music: 'https://wedvite.net/toscana/intro-music.mp3',
+    heroVideo: 'images/hero-video.mp4',
+    heroPoster: 'images/goldleaf-terracotta-open-poster.jpg',
+    music: 'alf_leila_9_31_to_10_00.mp3',
     gallery: [
-      'https://wedvite.net/gallery/gallery-1.jpg',
-      'https://wedvite.net/gallery/gallery-2.jpg',
-      'https://wedvite.net/gallery/gallery-3.jpg',
-      'https://wedvite.net/gallery/gallery-4.jpg',
-      'https://wedvite.net/gallery/gallery-5.jpg',
-      'https://wedvite.net/gallery/gallery-6.jpg'
+      'images/WhatsApp%20Image%202026-12-05%20at%201.12.47%20AM.jpeg',
+      'images/WhatsApp%20Image%202026-12-05%20at%201.12.48%20AM.jpeg',
+      'images/WhatsApp%20Image%202026-12-05%20at%201.12.48%20AM%20(1).jpeg',
+      'images/WhatsApp%20Image%202026-12-05%20at%201.12.48%20AM%20(2).jpeg',
+      'images/WhatsApp%20Image%202026-12-05%20at%201.12.48%20AM%20(3).jpeg',
+      'images/WhatsApp%20Image%202026-12-05%20at%201.12.49%20AM.jpeg',
+      'images/WhatsApp%20Image%202026-12-05%20at%201.12.49%20AM%20(1).jpeg'
     ]
   },
 
-  galleryTitle: 'لحظات غرقنا فيها',
+  galleryTitle: 'Our Moments',
   galleryIntro:
-    'نرحب بكم في الأمسية التي نحتفل فيها ببداية حكايتنا — ليلة دافئة بين أحبّائنا، مليئة بالضحك والذكريات الجميلة.',
+    'Welcome to the evening where we celebrate the beginning of our story — a warm night among our loved ones, filled with laughter and beautiful memories.',
 
-  welcomeTitle: '!أهلاً وسهلاً',
+  welcomeTitle: 'Welcome!',
   welcomeText:
-    'يسعدنا أن تكونوا جزءاً من يومنا المميز. حضوركم يعني لنا الكثير، ونتطلع إلى مشاركتكم فرحتنا في أجواء ساحرة.',
+    'We are so happy to share this special day with you. Your presence means a great deal to us, and we look forward to celebrating together.',
 
   story:
-    'التقينا في يوم عادي واكتشفنا أن أجمل الحكايات تبدأ بابتسامة. اليوم ندعوكم لتكونوا جزءاً من بداية حكايتنا — ليلة مليئة بالحب والضحك والرقص تحت النجوم.',
+    'We met on an ordinary day and discovered that the most beautiful stories begin with a smile. Today, we invite you to join the beginning of our story — a night filled with love and laughter.',
 
-  schedule: [
-    { time: '5:00 م', title: 'استقبال الضيوف', note: 'مشروبات ترحيبية في الحديقة' },
-    { time: '6:00 م', title: 'مراسم الزفاف', note: 'لحظة القلوب تلتقي' },
-    { time: '7:30 م', title: 'عشاء احتفالي', note: 'أطباق توسكانية ونبيذ محلي' },
-    { time: '9:00 م', title: 'الحفل والرقص', note: 'حتى آخر لحظة من الفرح' }
-  ],
+  schedule: [],
 
-  // إعدادات Supabase
   supabaseUrl: 'https://rihbvsogcjhjerfzpaja.supabase.co',
-  supabasePublishableKey: 'sb_publishable_xWBoyf0dXYeN3MFsjOhRcA_GSa3CxQL',
+  supabasePublishableKey: 'sb_publishable_xWBoyf0dXYeN3MFsjOhRcA_GSa3CxQL'
 };
