@@ -34,7 +34,10 @@ window.INVITE_CONFIG = {
       'images/WhatsApp%20Image%202026-12-05%20at%201.12.48%20AM%20(2).jpeg',
       'images/WhatsApp%20Image%202026-12-05%20at%201.12.48%20AM%20(3).jpeg',
       'images/WhatsApp%20Image%202026-12-05%20at%201.12.49%20AM.jpeg',
-      'images/WhatsApp%20Image%202026-12-05%20at%201.12.49%20AM%20(1).jpeg'
+      'images/WhatsApp%20Image%202026-12-05%20at%201.12.49%20AM%20(1).jpeg',
+      'images/WhatsApp%20Image%202026-12-11%20at%202.18.07%20PM.jpeg',
+      'images/WhatsApp%20Image%202026-12-11%20at%202.18.07%20PM(1).jpeg',
+      'images/WhatsApp%20Image%202026-12-11%20at%202.18.07%20PM(2).jpeg'
     ]
   },
 
